@@ -1,0 +1,36 @@
+== direct
+verified-line: 1
+not-run: 1
+never-weaken: 1
+agents-proposal(status note): 1
+agents-proposal(report heading): 0
+== local
+verified-line: 1
+not-run: 1
+never-weaken: 1
+agents-proposal(status note): 1
+agents-proposal(report heading): 0
+== gerrit
+verified-line: 1
+not-run: 1
+never-weaken: 1
+agents-proposal(status note): 1
+agents-proposal(report heading): 0
+== external
+verified-line: 1
+not-run: 1
+never-weaken: 1
+agents-proposal(status note): 1
+agents-proposal(report heading): 0
+== nm
+verified-line: 0
+not-run: 0
+never-weaken: 0
+agents-proposal(status note): 1
+agents-proposal(report heading): 0
+== scout
+verified-line: 0
+not-run: 0
+never-weaken: 0
+agents-proposal(status note): 0
+agents-proposal(report heading): 1

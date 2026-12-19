@@ -1,0 +1,7 @@
+=== fm-brief.sh t-ext demo --mode direct-PR --forge external (lab config/external-review.md present)
+scaffolded: /tmp/fm-lab.qFkBgy/data/t-ext/brief.md (ship, mode=direct-PR forge=external; replace {TASK} and {FIRSTMATE_SPEC})
+exit=0
+93:If you found a project fact almost every contributor would need and the project's `AGENTS.md` lacks it, never write it; instead name it in one `note [at=<epoch>]: proposed AGENTS.md addition: {one line}` status line, at most one per task, and firstmate relays it to the captain, who alone decides additions.
+104:Never weaken, skip, or delete a test to make it pass; if a test fails, report the failure instead.
+105:Immediately before your done report, append one line `note [at=<epoch>]: verified: {command} -> {result}; {command} -> {result}` to the status file, one short clause per check you ran on the final head; write `note [at=<epoch>]: verified: Not run: {reason}` when you ran none.
+106:Do NOT run /no-mistakes. A human approves and merges the review; firstmate relays the outcome.

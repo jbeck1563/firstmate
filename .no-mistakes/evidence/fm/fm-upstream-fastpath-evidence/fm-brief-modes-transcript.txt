@@ -1,0 +1,60 @@
+=== fm-brief.sh t-dpr demo --mode direct-PR
+scaffolded: /tmp/fm-lab.5E1Qub/data/t-dpr/brief.md (ship, mode=direct-PR; replace {TASK} and {FIRSTMATE_SPEC})
+exit=0
+--- evidence-block lines:
+106:Never weaken, skip, or delete a test to make it pass; if a test fails, report the failure instead.
+107:Immediately before your done report, append one line `note [at=<epoch>]: verified: {command} -> {result}; {command} -> {result}` to the status file, one short clause per check you ran on the final head; write `note [at=<epoch>]: verified: Not run: {reason}` when you ran none.
+--- AGENTS.md proposal lines:
+93:If you found a project fact almost every contributor would need and the project's `AGENTS.md` lacks it, never write it; instead name it in one `note [at=<epoch>]: proposed AGENTS.md addition: {one line}` status line, at most one per task, and firstmate relays it to the captain, who alone decides additions.
+--- order check (evidence vs Do NOT run /no-mistakes / done):
+107:Immediately before your done report, append one line `note [at=<epoch>]: verified: {command} -> {result}; {command} -> {result}` to the status file, one short clause per check you ran on the final head; write `note [at=<epoch>]: verified: Not run: {reason}` when you ran none.
+108:Do NOT run /no-mistakes. The configured merge authority decides whether to merge the PR; firstmate relays the outcome.
+=== fm-brief.sh t-lo demo --mode local-only
+scaffolded: /tmp/fm-lab.5E1Qub/data/t-lo/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+exit=0
+--- evidence-block lines:
+103:Never weaken, skip, or delete a test to make it pass; if a test fails, report the failure instead.
+104:Immediately before your done report, append one line `note [at=<epoch>]: verified: {command} -> {result}; {command} -> {result}` to the status file, one short clause per check you ran on the final head; write `note [at=<epoch>]: verified: Not run: {reason}` when you ran none.
+--- AGENTS.md proposal lines:
+93:If you found a project fact almost every contributor would need and the project's `AGENTS.md` lacks it, never write it; instead name it in one `note [at=<epoch>]: proposed AGENTS.md addition: {one line}` status line, at most one per task, and firstmate relays it to the captain, who alone decides additions.
+--- order check (evidence vs Do NOT run /no-mistakes / done):
+102:When it is implemented and committed, append `done [at=<epoch>]: ready in branch fm/t-lo` to the status file and stop.
+104:Immediately before your done report, append one line `note [at=<epoch>]: verified: {command} -> {result}; {command} -> {result}` to the status file, one short clause per check you ran on the final head; write `note [at=<epoch>]: verified: Not run: {reason}` when you ran none.
+=== fm-brief.sh t-nm demo --mode no-mistakes
+scaffolded: /tmp/fm-lab.5E1Qub/data/t-nm/brief.md (ship, mode=no-mistakes; replace {TASK} and {FIRSTMATE_SPEC})
+exit=0
+--- evidence-block lines:
+(none)
+--- AGENTS.md proposal lines:
+96:If you found a project fact almost every contributor would need and the project's `AGENTS.md` lacks it, never write it; instead name it in one `note [at=<epoch>]: proposed AGENTS.md addition: {one line}` status line, at most one per task, and firstmate relays it to the captain, who alone decides additions.
+--- order check (evidence vs Do NOT run /no-mistakes / done):
+=== fm-brief.sh t-ger demo --mode direct-PR --forge gerrit
+scaffolded: /tmp/fm-lab.5E1Qub/data/t-ger/brief.md (ship, mode=direct-PR forge=gerrit shape=squash; replace {TASK} and {FIRSTMATE_SPEC})
+exit=0
+--- evidence-block lines:
+115:Never weaken, skip, or delete a test to make it pass; if a test fails, report the failure instead.
+116:Immediately before your done report, append one line `note [at=<epoch>]: verified: {command} -> {result}; {command} -> {result}` to the status file, one short clause per check you ran on the final head; write `note [at=<epoch>]: verified: Not run: {reason}` when you ran none.
+--- AGENTS.md proposal lines:
+93:If you found a project fact almost every contributor would need and the project's `AGENTS.md` lacks it, never write it; instead name it in one `note [at=<epoch>]: proposed AGENTS.md addition: {one line}` status line, at most one per task, and firstmate relays it to the captain, who alone decides additions.
+--- order check (evidence vs Do NOT run /no-mistakes / done):
+116:Immediately before your done report, append one line `note [at=<epoch>]: verified: {command} -> {result}; {command} -> {result}` to the status file, one short clause per check you ran on the final head; write `note [at=<epoch>]: verified: Not run: {reason}` when you ran none.
+117:Do NOT run /no-mistakes.
+=== fm-brief.sh t-ext demo --mode direct-PR --forge external
+error: forge=external needs /tmp/fm-lab.5E1Qub/config/external-review.md, the worker instructions for this home's review tool (docs/configuration.md "External review tool"); without it a worker has no way to publish except a push
+exit=1
+--- evidence-block lines:
+ugrep: warning: /tmp/fm-lab.5E1Qub/data/t-ext/brief.md: No such file or directory
+(none)
+--- AGENTS.md proposal lines:
+ugrep: warning: /tmp/fm-lab.5E1Qub/data/t-ext/brief.md: No such file or directory
+(none)
+--- order check (evidence vs Do NOT run /no-mistakes / done):
+ugrep: warning: /tmp/fm-lab.5E1Qub/data/t-ext/brief.md: No such file or directory
+=== fm-brief.sh t-sc demo --scout
+scaffolded: /tmp/fm-lab.5E1Qub/data/t-sc/brief.md (scout; replace {TASK} and {FIRSTMATE_SPEC})
+exit=0
+--- evidence-block lines:
+(none)
+--- AGENTS.md proposal lines:
+92:If you found a project fact almost every contributor would need and the project's `AGENTS.md` lacks it, never write it; instead name it in one line under a `Proposed AGENTS.md addition` heading in the report, at most one per task, and firstmate relays it to the captain, who alone decides additions.
+--- order check (evidence vs Do NOT run /no-mistakes / done):

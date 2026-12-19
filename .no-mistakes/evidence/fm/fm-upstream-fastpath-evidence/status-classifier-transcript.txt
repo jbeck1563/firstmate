@@ -1,0 +1,12 @@
+status file:
+working [at=1797631448]: implementing
+note [at=1797631448]: proposed AGENTS.md addition: run tests via bash tests/run.sh
+note [at=1797631448]: verified: bash tests/fm-dod-lib.test.sh -> all passed
+done [at=1797631448]: PR https://github.com/x/y/pull/1
+---
+last_status_line: done [at=1797631448]: PR https://github.com/x/y/pull/1
+last_crew_status_line: done [at=1797631448]: PR https://github.com/x/y/pull/1
+verb note recognized
+verb verified NOT recognized
+terminal: yes
+unrecognized-prefix check on verified note: ok
